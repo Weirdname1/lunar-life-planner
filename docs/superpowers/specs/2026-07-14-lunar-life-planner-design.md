@@ -61,11 +61,17 @@ Avoid:
 Example phrasing:
 
 - "今日适合的生活重心"
+- "Today's life focus"
 - "可以顺手推进的事"
+- "Small things to move forward"
 - "留白时间"
+- "White-space time"
 - "晚间收束"
+- "Evening wind-down"
 - "本周适合整理的线索"
+- "Threads worth sorting this week"
 - "给明天留一个轻一点的入口"
+- "Leave tomorrow a lighter entry point"
 
 ## First-Version Scope
 
@@ -187,35 +193,54 @@ Each template should include:
 
 ## Output Behavior
 
-The default output should be in Chinese unless the user asks otherwise.
+The default output should be in Chinese unless the user asks otherwise. If the user writes in English, asks for bilingual output, or is preparing content for a public GitHub demo, provide English equivalents for headings and key phrases.
 
 For a daily plan, include:
 
 - 今日主题
+- Today's theme
 - 今日色
+- Today's color
 - 生活重心
+- Life focus
 - 今日清单
+- Today's list
 - 留白时间
+- White-space time
 - 晚间收束
+- Evening wind-down
 - 笔记标题 or 笔记模板
+- Note title or note template
 
 For a weekly plan, include:
 
 - 本周主题
+- Weekly theme
 - 本周色
+- Weekly color
 - 三个重点
+- Three priorities
 - 分区清单
+- Sectioned task list
 - 留白安排
+- White-space arrangement
 - 周末复盘
+- Weekend review
 
 For a monthly plan, include:
 
 - 本月主题
+- Monthly theme
 - 本月色
+- Monthly color
 - 月度关键词
+- Monthly keywords
 - 四周节奏
+- Four-week rhythm
 - 月度清单
+- Monthly list
 - 月末复盘
+- Month-end review
 
 For note templates, include:
 
@@ -274,10 +299,15 @@ Validate the skill by checking:
 Example test prompts:
 
 - "用 lunar-life-planner 帮我生成今天的日计划。"
+- "Use lunar-life-planner to generate today's daily plan."
 - "我想做一个本周计划，带一点农历和中国传统色的感觉。"
+- "Create a weekly plan with a light lunar-calendar and traditional Chinese color feeling."
 - "帮我生成七月的月度清单和月末复盘模板。"
+- "Generate a July monthly list and month-end review template."
 - "今天是小暑后，我想要一个晚间复盘模板。"
+- "It is after Minor Heat; I want an evening reflection template."
 - "我最近很累，帮我做一个温柔但可执行的周计划。"
+- "I have been tired lately. Help me make a gentle but actionable weekly plan."
 
 ## Open Decisions
 

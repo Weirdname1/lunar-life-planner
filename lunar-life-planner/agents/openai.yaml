@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lunar Life Planner"
+  short_description: "Lunar-inspired plans and note templates"
+  default_prompt: "Use $lunar-life-planner to create a gentle daily plan with a traditional Chinese color anchor."

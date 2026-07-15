@@ -2,6 +2,190 @@
 
 Use these as structures, not rigid forms. Keep generated content concise and copy-ready.
 
+Default to the HTML visual card template. Use Markdown templates only when the user explicitly asks for Markdown or plain text.
+
+## HTML Visual Card
+
+Create one complete `.html` file. Replace bracketed text with real content and remove comments before final delivery.
+
+```html
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>[card title]</title>
+  <style>
+    :root {
+      --accent: [HEX];
+      --accent-soft: [soft HEX];
+      --ink: #263238;
+      --muted: #66706A;
+      --paper: #FBF8F0;
+      --line: rgba(38, 50, 56, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #ECE7DC;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "PingFang SC", sans-serif;
+    }
+
+    .planner-card {
+      width: 1080px;
+      min-height: 1350px;
+      max-width: min(100%, 1080px);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 72px;
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+    }
+
+    .eyebrow {
+      color: var(--muted);
+      font-size: 28px;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 64px;
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+
+    .theme {
+      padding-left: 24px;
+      border-left: 8px solid var(--accent);
+      font-size: 30px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .color-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 30px;
+    }
+
+    .swatch {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 1px solid var(--line);
+      flex: 0 0 auto;
+    }
+
+    section {
+      border-top: 1px solid var(--line);
+      padding-top: 24px;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: 34px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.2em;
+      font-size: 30px;
+      line-height: 1.65;
+    }
+
+    .note {
+      margin-top: auto;
+      color: var(--muted);
+      font-size: 24px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 760px) {
+      body {
+        padding: 12px;
+      }
+
+      .planner-card {
+        min-height: auto;
+        padding: 34px;
+        gap: 24px;
+      }
+
+      h1 {
+        font-size: 40px;
+      }
+
+      .eyebrow,
+      .theme,
+      .color-row,
+      ul {
+        font-size: 20px;
+      }
+
+      h2 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="planner-card">
+    <div class="eyebrow">[date or period] · [solar term or seasonal context]</div>
+    <h1>[theme title]</h1>
+    <p class="theme">[one sentence life focus]</p>
+
+    <div class="color-row">
+      <span class="swatch" aria-hidden="true"></span>
+      <strong>[color name]</strong>
+      <span>[HEX] · [color mood]</span>
+    </div>
+
+    <section>
+      <h2>[Todo heading]</h2>
+      <ul>
+        <li>[must-do item]</li>
+        <li>[small move-forward item]</li>
+        <li>[can-wait item]</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>留白时间 / White-Space Time</h2>
+      <ul>
+        <li>[rest or buffer block]</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>[Reflection heading]</h2>
+      <ul>
+        <li>[reflection prompt]</li>
+        <li>[reflection prompt]</li>
+        <li>[reflection prompt]</li>
+      </ul>
+    </section>
+
+    <p class="note">[brief footer note about seasonal/lunar inspiration]</p>
+  </main>
+</body>
+</html>
+```
+
 ## Daily Plan
 
 ```markdown

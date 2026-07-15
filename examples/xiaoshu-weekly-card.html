@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小暑后的留白周计划</title>
+  <style>
+    :root {
+      --accent: #D6E9F8;
+      --accent-strong: #2E59A7;
+      --accent-soft: #EEF7FC;
+      --ink: #263238;
+      --muted: #66706A;
+      --paper: #FBF8F0;
+      --line: rgba(38, 50, 56, 0.14);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: #ECE7DC;
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "PingFang SC", sans-serif;
+    }
+
+    .planner-card {
+      width: 1080px;
+      min-height: 1350px;
+      max-width: min(100%, 1080px);
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 72px;
+      display: flex;
+      flex-direction: column;
+      gap: 34px;
+    }
+
+    .eyebrow {
+      color: var(--muted);
+      font-size: 28px;
+      letter-spacing: 0;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 64px;
+      line-height: 1.12;
+      letter-spacing: 0;
+    }
+
+    .theme {
+      padding: 22px 24px;
+      border-left: 8px solid var(--accent-strong);
+      background: var(--accent-soft);
+      font-size: 30px;
+      line-height: 1.6;
+      color: var(--muted);
+    }
+
+    .color-row {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 30px;
+    }
+
+    .swatch {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 1px solid var(--line);
+      flex: 0 0 auto;
+    }
+
+    section {
+      border-top: 1px solid var(--line);
+      padding-top: 24px;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: 34px;
+      line-height: 1.25;
+      letter-spacing: 0;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.2em;
+      font-size: 30px;
+      line-height: 1.65;
+    }
+
+    li + li {
+      margin-top: 8px;
+    }
+
+    .note {
+      margin-top: auto;
+      color: var(--muted);
+      font-size: 24px;
+      line-height: 1.5;
+    }
+
+    @media (max-width: 760px) {
+      body {
+        padding: 12px;
+      }
+
+      .planner-card {
+        min-height: auto;
+        padding: 34px;
+        gap: 24px;
+      }
+
+      h1 {
+        font-size: 40px;
+      }
+
+      .eyebrow,
+      .theme,
+      .color-row,
+      ul {
+        font-size: 20px;
+      }
+
+      h2 {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="planner-card">
+    <div class="eyebrow">本周计划 · 小暑后 / After Minor Heat</div>
+    <h1>小暑后的留白与降噪</h1>
+    <p class="theme">最近有点累时，本周不用靠用力取胜。先把任务变轻，把节奏放稳，给自己留一个能呼吸的入口。</p>
+
+    <div class="color-row">
+      <span class="swatch" aria-hidden="true"></span>
+      <strong>月白</strong>
+      <span>#D6E9F8 · 清、静、留有余地</span>
+    </div>
+
+    <section>
+      <h2>三个重点 / Three Priorities</h2>
+      <ul>
+        <li>只保留一个真正重要的推进项，把它拆成三个小动作。</li>
+        <li>日常维护做低配版：饮水、睡眠、必要回复，先不失控。</li>
+        <li>每天留一个 20 分钟空格，不补任务，也不刷焦虑。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>分区清单 / Sectioned List</h2>
+      <ul>
+        <li>工作/学习：选出唯一主线任务，今天只做第一步。</li>
+        <li>生活维护：清理一个小区域，准备两个低负担餐食选项。</li>
+        <li>关系与沟通：回复真正需要回应的人，推迟不必要承诺。</li>
+        <li>身体与恢复：每天一次 10 分钟散步或拉伸。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>留白时间 / White-Space Time</h2>
+      <ul>
+        <li>每天保留一个月白时段：发呆、散步、洗澡、整理一页笔记都可以。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>周末复盘 / Weekend Review</h2>
+      <ul>
+        <li>哪件事值得保留？</li>
+        <li>哪个承诺其实可以变轻？</li>
+        <li>下周只先开始的一件事是什么？</li>
+      </ul>
+    </section>
+
+    <p class="note">农历与节气在这里作为生活规划灵感使用，不作为严格黄历判断。给自己留白，也是计划的一部分。</p>
+  </main>
+</body>
+</html>

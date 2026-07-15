@@ -1,26 +1,28 @@
 ---
 name: lunar-life-planner
-description: Generate daily, weekly, and monthly life plans, note templates, and reflections inspired by the Chinese lunisolar calendar, solar terms, seasonal rhythm, and traditional Chinese colors. Use when the user asks for day/week/month planning, todo lists, morning pages, evening reflections, weekly or monthly reviews, or aesthetic journaling with lunar-calendar, seasonal, solar-term, Chinese traditional color, 留白, or gentle life-planning cues. Reframe fortune-telling or strict almanac-style requests into practical planning energy, reflection prompts, and low-risk suggestions.
+description: Generate screenshot-ready single-file HTML visual cards for daily, weekly, and monthly life plans, note templates, and reflections inspired by the Chinese lunisolar calendar, solar terms, seasonal rhythm, and traditional Chinese colors. Use when the user asks for an HTML card, image-like planner, shareable daily/weekly/monthly plan, todo card, morning page, evening reflection, weekly or monthly review, or aesthetic journaling with lunar-calendar, seasonal, solar-term, Chinese traditional color, 留白, or gentle life-planning cues. Reframe fortune-telling or strict almanac-style requests into practical planning energy, reflection prompts, and low-risk suggestions.
 ---
 
 # Lunar Life Planner
 
 ## Overview
 
-Create clear, copy-ready plans and note templates with a gentle seasonal aesthetic. Use lunar, solar-term, and traditional color references as inspiration for modern life planning, not as fortune-telling or hard "宜/忌" instructions.
+Create clear, screenshot-ready plans and note templates as a single-file HTML visual card with a gentle seasonal aesthetic. Use lunar, solar-term, and traditional color references as inspiration for modern life planning, not as fortune-telling or hard "宜/忌" instructions.
 
-Default to Chinese output. If the user writes in English, asks for bilingual output, or is preparing public GitHub/demo material, include English equivalents for headings and key phrases.
+Default to creating an `.html` file that visually behaves like an image card. Markdown-only output is secondary: use it only when the user explicitly asks for Markdown, plain text, or a quick chat preview.
+
+Default to Chinese card content. If the user writes in English, asks for bilingual output, or is preparing public GitHub/demo material, include English equivalents for headings and key phrases.
 
 ## Workflow
 
 1. Identify the requested shape:
-   - Daily plan
-   - Weekly plan
-   - Monthly plan
-   - Morning page
-   - Evening reflection
-   - Weekly review
-   - Monthly review
+   - Daily HTML visual card
+   - Weekly HTML visual card
+   - Monthly HTML visual card
+   - Morning page card
+   - Evening reflection card
+   - Weekly review card
+   - Monthly review card
 2. Identify available time context:
    - Explicit date, "today", week, month, lunar date, solar term, season, location, mood, workload, or deadline.
    - Use user-provided lunar or solar-term context first.
@@ -29,11 +31,14 @@ Default to Chinese output. If the user writes in English, asks for bilingual out
    - `references/seasonal-themes.md` for seasons, Gregorian months, lunar months, and solar terms.
    - `references/traditional-colors.md` to choose one main color and optional support colors.
    - `references/output-templates.md` for the requested output structure.
+   - `references/html-card-guidelines.md` for the default screenshot-ready HTML card format.
 4. Choose a theme and color:
    - Match seasonal energy to the user's real constraints.
    - Prefer one main traditional color with HEX value.
    - Add up to two support colors only when useful for notes, slides, or page styling.
 5. Generate the output:
+   - Create a complete single-file HTML visual card unless the user asks for another format.
+   - Save the HTML file in the current workspace when file creation is available.
    - Put practical task structure before decorative explanation.
    - Keep the voice clear, calm, useful, lightly poetic, and modern.
    - Include a small "留白" or white-space element when appropriate.
@@ -75,7 +80,17 @@ For medical, legal, financial, or other high-stakes decisions, do not imply that
 
 ## Output Requirements
 
-Make outputs easy to copy into Notion, Obsidian, Apple Notes, Markdown files, or a personal planner.
+Make the default output a single-file HTML visual card that is easy to open in a browser and screenshot as a shareable image. Use embedded CSS only. Do not rely on network fonts, external images, remote CSS, or JavaScript frameworks.
+
+For HTML output:
+
+- Use a fixed card canvas such as 1080px by 1350px for image-like sharing, with responsive scaling for smaller screens.
+- Use the selected traditional color as the visual anchor.
+- Keep generous white space and readable type.
+- Include all content inside one `.planner-card`.
+- Add a short footer noting that lunar/seasonal context is used as life-planning inspiration when exact lunar data is not provided.
+
+For Markdown output, only when explicitly requested, make outputs easy to copy into Notion, Obsidian, Apple Notes, Markdown files, or a personal planner.
 
 Daily outputs should include:
 
@@ -117,6 +132,8 @@ Note and reflection templates should include:
 
 - "用 lunar-life-planner 帮我生成今天的日计划。"
 - "Use lunar-life-planner to generate today's daily plan."
+- "用 lunar-life-planner 生成一张今天的 HTML 计划卡片。"
+- "Use lunar-life-planner to create a screenshot-ready HTML daily planner card."
 - "我想做一个本周计划，带一点农历和中国传统色的感觉。"
 - "Create a weekly plan with a light lunar-calendar and traditional Chinese color feeling."
 - "帮我生成七月的月度清单和月末复盘模板。"
